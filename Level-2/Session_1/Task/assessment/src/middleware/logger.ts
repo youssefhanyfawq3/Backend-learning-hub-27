@@ -1,7 +1,11 @@
 import { Request, Response, NextFunction } from "express";
+import { log } from "node:console";
 
-export const logger = (req: Request, res: Response, next: NextFunction): void => {
-  // TODO: console.log method, url, and ISO timestamp
-  // TODO: call next()
-  throw new Error("Not implemented");
+export const logger = (
+  req: Request,
+  res: Response,
+  next: NextFunction,
+): void => {
+  log(req.method, req.url, new Date().toISOString());
+  next();
 };

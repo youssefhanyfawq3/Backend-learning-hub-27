@@ -7,48 +7,37 @@
 ## Tasks
 
 ### 1️⃣ Types & Variables
-- Create a `type` called `ItemID` that accepts either a `number` or a `string`.
-- Create a union type `ItemCategory` containing `"electronics"`, `"books"`, and `"personal"`.
-- Create an enum `ItemStatus` containing `Lost`, `Found`, and `Returned`.
-- Create variables using explicit type annotations and type inference.
+
+
+
+
 
 ### 2️⃣ Interfaces & Objects
-Create an interface `LostItem` containing:
-- `id`
-- `name`
-- `category`
-- `status`
-- `description` (optional)
-- `reportedAt` (readonly)
 
-Create at least 2 lost items using this interface.
+
+
 
 ### 3️⃣ Functions
-Write a function `reportItem()` that:
-- Accepts an item name, category, and ID.
-- Has a default value for the item's status.
-- Returns a `LostItem`.
 
-Write another function `findItem()` that accepts an array of items and an ID, and returns the matching item or `undefined`.
+
+
 
 ### 4️⃣ Arrays & Tuples
 - Create an array containing the reported items.
-- Create a tuple called `location` containing a building name and a room number.
+
 - Log the location of the lost item.
 
 ### 5️⃣ Union Types & Type Narrowing
 Some students report their IDs in different formats.
 
-- Create a function that accepts an `ItemID`.
-- Use a type guard to check whether the ID is a number or a string.
-- Handle both cases correctly.
+
 
 ### 6️⃣ Generics
 Create a generic function called `wrapInResponse<T>()` that takes any value and returns an object containing:
 - `success`
 - `data`
 
-Use it with a `LostItem` and an array of `LostItem`.
+
 
 ### 7️⃣ Utility Types
 The rescue team sometimes updates only part of an item's information.
@@ -57,11 +46,7 @@ The rescue team sometimes updates only part of an item's information.
 - Write a function that updates an existing item without replacing all its properties.
 
 ### 8️⃣ Classes & Access Modifiers
-Create a class `RescueTeam` that:
-- Has a `readonly` team name.
-- Has a `private` array storing reported items.
-- Has a method to add a lost item.
-- Has a method to display all reported items.
+
 
 ---
 
